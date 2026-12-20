@@ -47,6 +47,8 @@ def check_file(p, root, st, err, warn):
                 pre = [x.strip() for x in lines[:no - 1] if x.strip()]
                 if pre and not (pre[0].startswith("::: info PART") and pre[-1] == ":::" and len(pre) == 3):
                     err.append(f"{rel}: 장 제목(# ) 앞에는 부(PART) 간지 세 줄만 올 수 있습니다")
+        if re.search(r"【그림 \d+", s):
+            err.append(f"{rel} 줄 {no}: 아직 그림과 합치지 않은 자리 표시입니다: {s[:30]} → 캡처 후 merge_figures.py 를 실행하세요")
         if re.match(r"^#{4,}\s", s):
             err.append(f"{rel} 줄 {no}: 네 단계 이상 제목(####)은 쓰지 않습니다 → ### 로 바꾸세요")
         if s.startswith("## "):

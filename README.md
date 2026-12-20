@@ -93,6 +93,9 @@ chapters/99-epilogue.md     # 에필로그
 | `SKILL.md` | AI 가 읽는 스킬 설명 |
 | `references/writing-guide.md` | 1인 저자 원고 작성 기준 |
 | `scripts/new_book.py` | 원고 폴더와 틀 만들기 |
+| `scripts/gdoc_import.py` | 구글 문서 Markdown 초안을 장 파일로 옮기기 |
+| `scripts/capture_list.py` | 그림 자리에서 캡처 목록표 만들기 |
+| `scripts/merge_figures.py` | 찍은 그림과 초안 합치기 |
 | `scripts/check_book.py` | 원고 점검 |
 | `scripts/make_submission.py` | 점검 후 제출 zip 만들기 |
 
