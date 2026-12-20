@@ -18,7 +18,7 @@
 
 | AI | 설치 명령 |
 |---|---|
-| Claude Code | `git clone https://github.com/mintorain/duon-author-writer ~/.claude/skills/duon-author-writer` |
+| Claude Code · 클로드 데스크탑(Code 탭) | `git clone https://github.com/mintorain/duon-author-writer ~/.claude/skills/duon-author-writer` |
 | 챗GPT(코덱스) | `git clone https://github.com/mintorain/duon-author-writer ~/.agents/skills/duon-author-writer` |
 | 제미나이(Gemini CLI) | `gemini skills install https://github.com/mintorain/duon-author-writer` |
 
