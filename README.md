@@ -22,6 +22,7 @@
 | 챗GPT(코덱스) | `git clone https://github.com/mintorain/duon-author-writer ~/.agents/skills/duon-author-writer` |
 | 제미나이(Gemini CLI) | `gemini skills install https://github.com/mintorain/duon-author-writer` |
 
+- 코덱스는 설치 뒤 다시 시작하고, `$duon-author-writer` 로 부르거나 평소 말로 요청합니다.
 - 제미나이는 설치 뒤 대화창에서 `/skills reload` 를 입력합니다.
 - 깃(git)이 없으면 이 페이지의 **Code → Download ZIP** 으로 받아, 압축을 푼 폴더 이름을 `duon-author-writer` 로 바꾸고 위 표의 위치에 둡니다.
 - 새 버전으로 바꿀 때는 설치한 폴더에서 `git pull` 을 실행합니다.
@@ -91,6 +92,7 @@ chapters/99-epilogue.md     # 에필로그
 | 경로 | 내용 |
 |---|---|
 | `SKILL.md` | AI 가 읽는 스킬 설명 |
+| `agents/openai.yaml` | 코덱스 표시 이름과 호출 설정 |
 | `references/writing-guide.md` | 1인 저자 원고 작성 기준 |
 | `scripts/new_book.py` | 원고 폴더와 틀 만들기 |
 | `scripts/gdoc_import.py` | 구글 문서 Markdown 초안을 장 파일로 옮기기 |

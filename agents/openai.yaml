@@ -1,0 +1,6 @@
+interface:
+  display_name: "두온 저자 원고 작성"
+  short_description: "1인 저자 원고 작성, 점검, 제출 묶음 만들기"
+  default_prompt: "$duon-author-writer 책 원고 쓰기를 시작할게"
+policy:
+  allow_implicit_invocation: true
